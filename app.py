@@ -194,9 +194,11 @@ fig1.update_layout(
     barmode='group',
     xaxis_tickangle=-45,
     template='plotly_dark',
-    height=500
+    height=500,
+    xaxis=dict(fixedrange=True),
+    yaxis=dict(fixedrange=True)
 )
-st.plotly_chart(fig1, use_container_width=True)
+st.plotly_chart(fig1, use_container_width=True, config={"displayModeBar": False})
 
 # ── Chart 2: Error by Team ────────────────────────────────────
 st.subheader("Prediction Error by Team (Lower = More Accurate)")
@@ -221,9 +223,11 @@ fig2.update_layout(
     barmode='group',
     xaxis_tickangle=-45,
     template='plotly_dark',
-    height=500
+    height=500,
+    xaxis=dict(fixedrange=True),
+    yaxis=dict(fixedrange=True)
 )
-st.plotly_chart(fig2, use_container_width=True)
+st.plotly_chart(fig2, use_container_width=True, config={"displayModeBar": False})
 
 st.divider()
 
@@ -260,9 +264,11 @@ fig3.update_layout(
     barmode='group',
     xaxis_tickangle=-45,
     template='plotly_dark',
-    height=500
+    height=500,
+    xaxis=dict(fixedrange=True),
+    yaxis=dict(fixedrange=True)
 )
-st.plotly_chart(fig3, use_container_width=True)
+st.plotly_chart(fig3, use_container_width=True, config={"displayModeBar": False})
 
 # Chart 4: Error by team (extreme teams only)
 fig4 = go.Figure()
@@ -285,9 +291,11 @@ fig4.update_layout(
     barmode='group',
     xaxis_tickangle=-45,
     template='plotly_dark',
-    height=500
+    height=500,
+    xaxis=dict(fixedrange=True),
+    yaxis=dict(fixedrange=True)
 )
-st.plotly_chart(fig4, use_container_width=True)
+st.plotly_chart(fig4, use_container_width=True, config={"displayModeBar": False})
 
 st.divider()
 

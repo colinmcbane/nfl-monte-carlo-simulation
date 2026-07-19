@@ -275,7 +275,9 @@ fig1.update_layout(
     yaxis_title='Wins',
     barmode='group',
     xaxis_tickangle=90,
-    template='plotly_dark'
+    template='plotly_dark',
+    xaxis=dict(fixedrange=True),
+    yaxis=dict(fixedrange=True)
 )
 
 fig1.show()
@@ -304,7 +306,9 @@ fig2.update_layout(
     yaxis_title='Absolute Error (Wins)',
     barmode='group',
     xaxis_tickangle=90,
-    template='plotly_dark'
+    template='plotly_dark',
+    xaxis=dict(fixedrange=True),
+    yaxis=dict(fixedrange=True)
 )
 
 fig2.show()
@@ -342,7 +346,9 @@ fig3.update_layout(
     yaxis_title='Wins',
     barmode='group',
     xaxis_tickangle=90,
-    template='plotly_dark'
+    template='plotly_dark',
+    xaxis=dict(fixedrange=True),
+    yaxis=dict(fixedrange=True)
 )
 
 fig3.show()
@@ -371,7 +377,9 @@ fig4.update_layout(
     yaxis_title='Absolute Error (Wins)',
     barmode='group',
     xaxis_tickangle=90,
-    template='plotly_dark'
+    template='plotly_dark',
+    xaxis=dict(fixedrange=True),
+    yaxis=dict(fixedrange=True)
 )
 
 fig4.show()
