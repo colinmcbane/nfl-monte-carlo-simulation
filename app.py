@@ -52,7 +52,7 @@ def load_schedule():
     Pull and cache the 2024 NFL regular season schedule
     Maps team abbreviations to full names to match Excel sheet
     """
-    schedule = nfl.import_schedules([2024])
+    schedule = pd.read_csv(BASE_DIR / 'schedule_2024.csv')
     schedule = schedule[schedule['game_type'] == 'REG']
     schedule = schedule[['week', 'home_team', 'away_team']]
 
